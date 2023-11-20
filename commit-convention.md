@@ -1,6 +1,6 @@
 <br>
 
-# 1. Commit 메시지 구조 😆
+# 1. Commit 메시지 구조 
 ```
 type : 수정 및 변경사항 간단히 적기 #이슈번호
 ```
@@ -20,7 +20,7 @@ ex)
 
 <br>
 
-# 2. Commit Type 🐯🐯
+# 2. Commit Type 
 
 Type | 설명
 -- | --
